@@ -11,7 +11,7 @@
   const app = document.getElementById('preview-app');
   const labels = zh ? {
     name: '李君儒', role: '清华大学 · 交叉信息研究院', research: '理论密码学与安全多方计算',
-    kicker: '研究，连接理论与可能。', intern: '蚂蚁 CPLab · 后量子研究实习',
+    kicker: '研究，连接理论与可能。', intern: '蚂蚁 CPLab · 后量子密码学研究实习',
     about: '关于我', education: '教育经历', publications: '发表论文', teaching: '教学经历',
     experience: '个人经历', awards: '获奖荣誉', blog: '博客', email: '联系我', scholar: '谷歌学术',
     cv: '简历', menu: '菜单', back: '全部设计', topics: '研究兴趣', blogTitle: 'Blog',
@@ -19,7 +19,7 @@
     institute: '清华大学 / IIIS', affiliation: '博士研究生', portrait: '李君儒的照片'
   } : {
     name: 'Junru Li', role: 'IIIS · Tsinghua University', research: 'Theoretical cryptography & secure computation',
-    kicker: 'Exploring theory. Building trust.', intern: 'Ant CPLab · Post-quantum research intern',
+    kicker: 'Exploring theory. Building trust.', intern: 'Ant CPLab · Post-quantum cryptography research intern',
     about: 'About', education: 'Education', publications: 'Publications', teaching: 'Teaching',
     experience: 'Experience', awards: 'Selected awards', blog: 'Blog', email: 'Get in touch', scholar: 'Scholar',
     cv: 'CV', menu: 'Menu', back: 'All designs', topics: 'Research interests', blogTitle: 'Blog',

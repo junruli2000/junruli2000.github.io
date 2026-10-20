@@ -11,7 +11,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a third-year Ph.D. student in [Institute for Interdisciplinary Information Sciences (IIIS)](https://iiis.tsinghua.edu.cn/), [Tsinghua University](https://www.tsinghua.edu.cn/), advised by Prof. [Yifan Song](https://crypto-song.github.io/). I am also a post-quantum research intern at [Ant Group's CPLab](https://antcplab.github.io/). Before joining Tsinghua University, I received my bachelor's degree in [Institute of Mathematical Sciences (IMS)](https://ims.shanghaitech.edu.cn/), [ShanghaiTech University](https://www.shanghaitech.edu.cn/) in 2024.
+I am a third-year Ph.D. student in [Institute for Interdisciplinary Information Sciences (IIIS)](https://iiis.tsinghua.edu.cn/), [Tsinghua University](https://www.tsinghua.edu.cn/), advised by Prof. [Yifan Song](https://crypto-song.github.io/). I am also a post-quantum cryptography research intern at [Ant Group's CPLab](https://antcplab.github.io/). Before joining Tsinghua University, I received my bachelor's degree in [Institute of Mathematical Sciences (IMS)](https://ims.shanghaitech.edu.cn/), [ShanghaiTech University](https://www.shanghaitech.edu.cn/) in 2024.
 
 My research interest is theoretical cryptography, with a special focus on secure multi-party computation. I'm also interested in other topics of theoretical computer science.
 
@@ -51,6 +51,8 @@ Currently, I am also interested in AI4Crypto and AI Security. If you have any id
 - Online Research Intern, Peking University, advised by Prof. [Tianren Liu](https://liutianren.com) (04/2023 - 06/2023)
 
 <h2 id="awards"> Selected Awards</h2>
+
+- China Optics Valley Scholarship, 2026
 
 - Lingjun Pioneer Scholarship, 2025
 

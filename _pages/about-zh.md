@@ -8,7 +8,7 @@ excerpt: "清华大学交叉信息研究院博士生，研究方向为理论密�
 author_profile: true
 ---
 
-我目前是[清华大学](https://www.tsinghua.edu.cn/)[交叉信息研究院（IIIS）](https://iiis.tsinghua.edu.cn/)的三年级博士生，导师为[宋一凡](https://crypto-song.github.io/)教授。同时，我在[蚂蚁集团 CPLab](https://antcplab.github.io/)担任后量子研究员实习生。加入清华大学之前，我于 2024 年在[上海科技大学](https://www.shanghaitech.edu.cn/)[数学科学研究所（IMS）](https://ims.shanghaitech.edu.cn/)获得学士学位。
+我目前是[清华大学](https://www.tsinghua.edu.cn/)[交叉信息研究院（IIIS）](https://iiis.tsinghua.edu.cn/)的三年级博士生，导师为[宋一凡](https://crypto-song.github.io/)教授。同时，我在[蚂蚁集团 CPLab](https://antcplab.github.io/)担任后量子密码学研究员实习生。加入清华大学之前，我于 2024 年在[上海科技大学](https://www.shanghaitech.edu.cn/)[数学科学研究所（IMS）](https://ims.shanghaitech.edu.cn/)获得学士学位。
 
 我的研究方向是理论密码学，重点关注安全多方计算。我也对理论计算机科学的其他方向感兴趣。
 
@@ -47,6 +47,8 @@ author_profile: true
 - 远程研究实习生，北京大学，导师为[刘天任](https://liutianren.com)教授（2023 年 4 月—2023 年 6 月）
 
 <h2 id="awards">获奖荣誉</h2>
+
+- 中国光谷奖学金，2026 年
 
 - 清华之友—灵均领航奖学金，2025 年
 
