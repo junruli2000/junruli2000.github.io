@@ -1,0 +1,24 @@
+_pages/about.md
+  s_ff5109c7c44c64::t_8e19a05e564e2c 18,45
+_pages/about-zh.md
+  s_ff5109c7c44c64::t_8e19a05e564e2c 15,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b5b5cbeb0ade6d873c8aec88e9e9015d0c9d95f4",
+  "prompts": {},
+  "sessions": {
+    "s_ff5109c7c44c64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f2b-5fbd-7ba3-b56f-b3a829888c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李君儒 <lijunru@U-744RWV07-0201.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8e19a05e564e2c": 32
+  }
+}
