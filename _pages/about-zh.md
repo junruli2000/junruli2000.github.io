@@ -12,7 +12,7 @@ author_profile: true
 
 我的研究方向是理论密码学，重点关注安全多方计算。我也对理论计算机科学的其他方向感兴趣。
 
-目前，我还关注 AI4Crypto（人工智能辅助密码学研究）和人工智能安全。如果你有想交流的想法，欢迎通过 [jr-li24@mails.tsinghua.edu.cn](mailto:jr-li24@mails.tsinghua.edu.cn) 与我联系。
+目前，我还关注 AI4Crypto（人工智能辅助密码学研究）、形式化验证和人工智能安全。如果你有想交流的想法，欢迎通过 [jr-li24@mails.tsinghua.edu.cn](mailto:jr-li24@mails.tsinghua.edu.cn) 与我联系。
 
 <h2 id="education">教育经历</h2>
 
@@ -38,7 +38,7 @@ author_profile: true
 
 <h2 id="experience">个人经历</h2>
 
-- 审稿人：ASIACRYPT 2024、ASIACRYPT 2025、TCC 2025、PODC 2026、FOCS 2026、TCC 2026
+- 审稿人：ASIACRYPT 2024、ASIACRYPT 2025、TCC 2025、PODC 2026、FOCS 2026、TCC 2026、STOC 2027
 
 - 研究实习生，[期智研究院](https://www.sqz.ac.cn/)（2024 年 7 月—2025 年 8 月）
 

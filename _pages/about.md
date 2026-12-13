@@ -15,7 +15,7 @@ I am a third-year Ph.D. student in [Institute for Interdisciplinary Information 
 
 My research interest is theoretical cryptography, with a special focus on secure multi-party computation. I'm also interested in other topics of theoretical computer science.
 
-Currently, I am also interested in AI4Crypto and AI Security. If you have any ideas you would like to discuss, please feel free to contact me at jr-li24@mails.tsinghua.edu.cn.
+I am also interested in AI4Crypto, formal verification, and AI Security. If you have any ideas you would like to discuss, please feel free to contact me at jr-li24@mails.tsinghua.edu.cn.
 
 
 <h2 id="education"> Education</h2>
@@ -42,7 +42,7 @@ Currently, I am also interested in AI4Crypto and AI Security. If you have any id
 
 <h2 id="experience"> Experience</h2>
 
-- External Reviewer: ASIACRYPT 2024, ASIACRYPT 2025, TCC 2025, PODC 2026, FOCS 2026, TCC 2026
+- External Reviewer: ASIACRYPT 2024, ASIACRYPT 2025, TCC 2025, PODC 2026, FOCS 2026, TCC 2026, STOC 2027
 
 - Research Intern, [Shanghai Qi Zhi Institute](https://www.sqz.ac.cn/) (07/2024 - 08/2025)
 
