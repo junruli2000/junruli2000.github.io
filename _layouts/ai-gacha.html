@@ -1,0 +1,30 @@
+{% include locale.html %}
+<!doctype html>
+<html lang="{{ locale.html_lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0e172b">
+    {% include seo.html %}
+    <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/workspace.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  </head>
+  <body>
+    <main class="ai-gacha">
+      <header class="workspace-heading">
+        <h1>{{ page.title | escape }}</h1>
+      </header>
+      <div class="section-body">
+        <p>{{ page.excerpt | escape }}</p>
+        <ul>
+          {% for paper in site.data.ai_gacha %}
+            <li>
+              <time datetime="{{ paper.month }}">{{ paper.month }}</time>
+              <a href="{{ paper.pdf | relative_url }}" lang="en" type="application/pdf">{{ paper.title | escape }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>

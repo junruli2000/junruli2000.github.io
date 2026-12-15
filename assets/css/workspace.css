@@ -90,8 +90,18 @@ a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible { outline: 2
 .paper-title + br { display: none; }
 .section-publications .section-body li a { display: inline-block; margin-top: 10px; padding: 4px 10px; background: #1b3147; border: 1px solid #365871; border-radius: 4px; color: #afd8df; font: 14px/1.6 var(--mono); text-decoration: none; }
 .section-publications .section-body li a:hover { border-color: var(--accent); background: #26445b; }
+.section-publications .section-body > p.ai-gacha-link { margin: 6px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); }
 .formula { font-family: "Iowan Old Style", "Palatino Linotype", serif; white-space: nowrap; }
 .formula sup { font-size: .7em; }
+
+.ai-gacha { max-width: 920px; margin: clamp(40px, 10vh, 100px) auto; padding: 0 24px; }
+.ai-gacha p { margin-bottom: 32px; font-size: 16px; line-height: 1.8; }
+.ai-gacha ul { border-block: 1px solid var(--rule); }
+.ai-gacha li { display: grid; grid-template-columns: max-content 1fr; gap: 4px 28px; align-items: baseline; line-height: 1.6; }
+.ai-gacha time { font: 15px/1.6 var(--mono); }
+@media (max-width: 600px) {
+  .ai-gacha li { grid-template-columns: 1fr; }
+}
 
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 27px 0 42px; border-top: 1px solid var(--rule); }
 .site-footer p { color: var(--muted); font-size: 11px; margin: 0; }

@@ -64,3 +64,6 @@
 - *Solving Convex-Concave Problems with $\tilde{\mathcal{O}}(ε^{-4/(3p+1)})$ $p$th-Order Oracle Complexity*   
   Lesi Chen, Xinliang Zhang, Chengchang Liu, **Junru Li**, Luo Luo, Jingzhao Zhang {{ locale.contribution_order }}     
   [arXiv](https://arxiv.org/abs/2604.19462)
+
+{% assign gacha_page = site.pages | where: "layout", "ai-gacha" | where: "lang", active_lang | first %}
+<p class="ai-gacha-link"><a href="{{ gacha_page.url | relative_url }}">{{ gacha_page.title }} <span aria-hidden="true">→</span></a></p>
