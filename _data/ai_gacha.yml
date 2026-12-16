@@ -45,23 +45,22 @@
       我们证明了上端点处的稳定性，并给出更稀疏的等差数列中最大值的二阶估计。这一方法还适用于有双向偏差的积性函数。在假设有理数上的 <i>abc</i> 不等式成立时，它也适用于 Lucas 序列中素数的出现秩。
 
 - month: "2026-12"
-  title: "Deterministic Equal-Area Packings of Reciprocal Rectangles"
+  title: "Packing Tails of Reciprocal Rectangles from Index 10⁹"
   pdf: /files/ai-gacha/reciprocal-packing.pdf
   abstract:
     en: >-
-      For every integer <span class="formula"><i>m</i> ≥ 10<sup>100</sup></span>, the rectangles of dimensions
-      <span class="formula">1/<i>n</i></span> by <span class="formula">1/(<i>n</i> + 1)</span>, <span class="formula"><i>n</i> ≥ <i>m</i></span>,
-      pack into every rectangle of area <span class="formula">1/<i>m</i></span> and aspect ratio at most <span class="formula">10<sup>−15</sup><i>m</i></span>.
-      The linear dependence on <i>m</i> is optimal up to a constant. The same aspect ratio bound holds for squares of side
-      <span class="formula">1/<i>n</i></span> with target area <span class="formula">∑<sub><i>n</i>≥<i>m</i></sub> <i>n</i><sup>−2</sup></span>.
-      Our main theorem allows independent errors of size <span class="formula"><i>n</i><sup>−13/10</sup></span> in both side lengths relative to
-      <span class="formula">1/(<i>n</i> + 1)</span> and a countable family of containers with small total semiperimeter.
-      We give a deterministic construction. We round the combined demand of gaps with similar heights
-      and use the ranks of the remaining indices to choose new row heights.
-      For effectively enumerated algebraic input, each tile can be located in finitely many steps.
-      Both packing results concern sufficiently late tails.
+      We prove with computer assistance that for every integer <span class="formula"><i>N</i> ≥ 10<sup>9</sup></span>
+      the rectangles of sides <span class="formula">1/<i>n</i>, 1/(<i>n</i> + 1)</span>, <span class="formula"><i>n</i> ≥ <i>N</i></span>,
+      fit in any rectangle of area <span class="formula">1/<i>N</i></span> and aspect ratio at most two.
+      A block of consecutive indices creates gaps with controlled heights.
+      A deadline rule then assigns later tiles to the gaps.
+      The computer-assisted step is a finite, integer-arithmetic bound for a recurrence on row ends, independent of <i>N</i>.
+      We also prove a limitation of retaining all gaps up to a single transition and a necessary condition on short separations in any solution.
+      The unit square problem starting at <span class="formula"><i>n</i> = 1</span> remains open in this work.
     zh: >-
-      对任意整数 <span class="formula"><i>m</i> ≥ 10<sup>100</sup></span>，所有边长分别为 <span class="formula">1/<i>n</i></span> 和 <span class="formula">1/(<i>n</i> + 1)</span> 的矩形（<span class="formula"><i>n</i> ≥ <i>m</i></span>），都可以无重叠地放入任意面积为 <span class="formula">1/<i>m</i></span>、长宽比不超过 <span class="formula">10<sup>−15</sup><i>m</i></span> 的矩形中。
-      在常数因子意义下，长宽比上界对 <i>m</i> 的线性依赖是最优的。对于边长为 <span class="formula">1/<i>n</i></span> 的正方形，当目标矩形的面积为 <span class="formula">∑<sub><i>n</i>≥<i>m</i></sub> <i>n</i><sup>−2</sup></span> 时，同样的长宽比上界也成立。
-      主定理允许两条边长分别相对于 <span class="formula">1/(<i>n</i> + 1)</span> 有不超过 <span class="formula"><i>n</i><sup>−13/10</sup></span> 的独立误差，也允许使用半周长总和较小的可数个容器。
-      我们给出了一种确定性构造，将高度相近的空隙所需的矩形数量合并后取整，再根据剩余下标的排序位置确定新行的高度。对于可有效枚举的代数数输入，每一块的位置都能在有限步内确定。两项铺砌结果都只涉及起始下标充分大的序列尾部。
+      我们借助计算机证明，对任意整数 <span class="formula"><i>N</i> ≥ 10<sup>9</sup></span>，所有边长分别为
+      <span class="formula">1/<i>n</i></span> 和 <span class="formula">1/(<i>n</i> + 1)</span> 的矩形（<span class="formula"><i>n</i> ≥ <i>N</i></span>）都能无重叠地放入任意面积为 <span class="formula">1/<i>N</i></span>、长宽比不超过 2 的矩形中。
+      我们先铺设一批编号连续的矩形，控制所留空隙的高度，再按最早截止时间优先的规则将后续矩形分配给这些空隙。
+      计算机辅助的部分只需通过有限次整数运算，为行尾空隙的递推式给出上界，计算与 <i>N</i> 无关。
+      我们还证明了将所有空隙保留到同一阶段再处理这一策略的局限，并给出任何解中短间隙分布必须满足的条件。
+      本文尚未解决从 <span class="formula"><i>n</i> = 1</span> 开始铺满单位正方形的问题。
