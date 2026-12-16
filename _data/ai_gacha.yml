@@ -1,25 +1,23 @@
 - month: "2026-12"
   title: "Simple Prime Factors of Repunits"
-  pdf: /files/ai-gacha/simple-prime-factors-of-repunits-n8.pdf
+  pdf: /files/ai-gacha/simple-prime-factors-of-repunits-n7.pdf
   abstract:
     en: >-
-      Assuming the spectral height comparison and local estimates specified in Section 2,
-      we prove that every repunit of length at least eight in every integer base <span class="formula"><i>a</i> ≥ 2</span>
-      has an odd prime divisor of multiplicity one. Write <span class="formula"><i>P</i>(<i>m</i>) = ∏<sub><i>p</i>∥<i>m</i></sub> <i>p</i></span>.
-      For <span class="formula"><i>n</i> ≥ 9</span> we obtain <span class="formula"><i>P</i>(<i>a</i><sup><i>n</i></sup> ± 1) &gt; <i>a</i> + 1</span>.
-      At lengths six and seven we establish existence of a simple prime factor when <i>a</i> or <span class="formula"><i>a</i> − 1</span> is powerful.
-      At length eight we prove that the product of the odd simple prime divisors of
-      <span class="formula">(<i>a</i><sup>8</sup> − <i>b</i><sup>8</sup>)/(<i>a</i> − <i>b</i>)</span> exceeds both 1 and
-      <span class="formula">exp(−1.976)<i>a</i><sup>.339</sup></span> whenever <span class="formula"><i>a</i> &gt; <i>b</i> &gt; 0</span> are coprime.
-      The key step rewrites the degree-eight form as a difference of fourth powers in two ways.
-      One choice gives totally real marks in the height inequality and reduces the ordinary case
-      to eight small bases that can be treated by hand.
+      Under the spectral height inequalities and local estimates stated in the paper, every repunit of length
+      <span class="formula"><i>n</i> ≥ 7</span> in any integer base <span class="formula"><i>a</i> ≥ 2</span>
+      has an odd prime factor of multiplicity one that does not divide <span class="formula"><i>a</i> − 1</span>.
+      At length seven, let <span class="formula"><i>W</i><sub>7</sub>(<i>a</i>)</span> be the product of all such primes.
+      The multiplicative order of <i>a</i> modulo each of them is seven.
+      Under the same hypotheses, we prove the uniform bound <span class="formula"><i>W</i><sub>7</sub>(<i>a</i>) &gt; <i>a</i><sup>4/61</sup></span>.
+      For <span class="formula">2 ≤ <i>a</i> &lt; 4 × 10<sup>10</sup></span>, a sieve on seventh roots of unity modulo prime squares
+      establishes the existence of such a prime unconditionally.
+      We also give quantitative bounds for signed powers and homogeneous repunits.
     zh: >-
-      假设第 2 节所列的谱高度比较和局部估计成立，我们证明，对任意整数进制 <span class="formula"><i>a</i> ≥ 2</span>，长度至少为 8 的全 1 数都有一个重数为 1 的奇素因子。
-      记 <span class="formula"><i>P</i>(<i>m</i>) = ∏<sub><i>p</i>∥<i>m</i></sub> <i>p</i></span>。当 <span class="formula"><i>n</i> ≥ 9</span> 时，我们得到 <span class="formula"><i>P</i>(<i>a</i><sup><i>n</i></sup> ± 1) &gt; <i>a</i> + 1</span>。
-      对于长度为 6 或 7 的全 1 数，若 <i>a</i> 或 <span class="formula"><i>a</i> − 1</span> 是强数，我们证明它有重数为 1 的素因子。
-      对于长度为 8 的情形，我们证明，只要整数 <span class="formula"><i>a</i> &gt; <i>b</i> &gt; 0</span> 互素，<span class="formula">(<i>a</i><sup>8</sup> − <i>b</i><sup>8</sup>)/(<i>a</i> − <i>b</i>)</span> 中所有重数为 1 的奇素因子的乘积就同时大于 1 和 <span class="formula">exp(−1.976)<i>a</i><sup>0.339</sup></span>。
-      证明的关键是用两种方式将这个八次型改写为两个四次幂之差。其中一种改写使高度不等式中的标记点全实，并将普通情形归结为 8 个可手算处理的小进制。
+      在文中所列的谱高度不等式和局部估计成立的条件下，我们证明，对任意整数进制 <span class="formula"><i>a</i> ≥ 2</span>，长度 <span class="formula"><i>n</i> ≥ 7</span> 的全 1 数都有一个重数为 1 且不整除 <span class="formula"><i>a</i> − 1</span> 的奇素因子。
+      当长度为 7 时，记所有这类素因子的乘积为 <span class="formula"><i>W</i><sub>7</sub>(<i>a</i>)</span>。对每个这样的素因子 <i>p</i>，<i>a</i> 模 <i>p</i> 的乘法阶均为 7。
+      在相同假设下，我们得到一致下界 <span class="formula"><i>W</i><sub>7</sub>(<i>a</i>) &gt; <i>a</i><sup>4/61</sup></span>。
+      对于 <span class="formula">2 ≤ <i>a</i> &lt; 4 × 10<sup>10</sup></span>，我们通过筛选模素数平方的七次单位根，无条件地证明了这类素因子的存在性。
+      文中还给出了带符号幂和齐次全 1 数的定量估计。
 
 - month: "2026-12"
   title: "Limit Profiles for Inverse Totient Counts in Sparse Arithmetic Progressions"
