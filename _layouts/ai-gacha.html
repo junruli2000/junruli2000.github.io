@@ -18,9 +18,20 @@
         <p>{{ page.excerpt | escape }}</p>
         <ul>
           {% for paper in site.data.ai_gacha %}
+            {% assign abstract_lang = active_lang %}
+            {% unless paper.abstract[abstract_lang] %}{% assign abstract_lang = 'en' %}{% endunless %}
             <li>
               <time datetime="{{ paper.month }}">{{ paper.month }}</time>
-              <a href="{{ paper.pdf | relative_url }}" lang="en" type="application/pdf">{{ paper.title | escape }}</a>
+              <a id="paper-{{ forloop.index }}" href="{{ paper.pdf | relative_url }}" lang="en" type="application/pdf">{{ paper.title | escape }}</a>
+              {% if paper.abstract[abstract_lang] %}
+                <details class="paper-abstract">
+                  <summary aria-describedby="paper-{{ forloop.index }}">
+                    <span class="show-abstract">{{ locale.show_abstract }}</span>
+                    <span class="hide-abstract">{{ locale.hide_abstract }}</span>
+                  </summary>
+                  <p lang="{{ site.data.locales[abstract_lang].html_lang }}">{{ paper.abstract[abstract_lang] }}</p>
+                </details>
+              {% endif %}
             </li>
           {% endfor %}
         </ul>

@@ -1,11 +1,67 @@
 - month: "2026-12"
   title: "Simple Prime Factors of Repunits"
   pdf: /files/ai-gacha/simple-prime-factors-of-repunits-n8.pdf
+  abstract:
+    en: >-
+      Assuming the spectral height comparison and local estimates specified in Section 2,
+      we prove that every repunit of length at least eight in every integer base <span class="formula"><i>a</i> ≥ 2</span>
+      has an odd prime divisor of multiplicity one. Write <span class="formula"><i>P</i>(<i>m</i>) = ∏<sub><i>p</i>∥<i>m</i></sub> <i>p</i></span>.
+      For <span class="formula"><i>n</i> ≥ 9</span> we obtain <span class="formula"><i>P</i>(<i>a</i><sup><i>n</i></sup> ± 1) &gt; <i>a</i> + 1</span>.
+      At lengths six and seven we establish existence of a simple prime factor when <i>a</i> or <span class="formula"><i>a</i> − 1</span> is powerful.
+      At length eight we prove that the product of the odd simple prime divisors of
+      <span class="formula">(<i>a</i><sup>8</sup> − <i>b</i><sup>8</sup>)/(<i>a</i> − <i>b</i>)</span> exceeds both 1 and
+      <span class="formula">exp(−1.976)<i>a</i><sup>.339</sup></span> whenever <span class="formula"><i>a</i> &gt; <i>b</i> &gt; 0</span> are coprime.
+      The key step rewrites the degree-eight form as a difference of fourth powers in two ways.
+      One choice gives totally real marks in the height inequality and reduces the ordinary case
+      to eight small bases that can be treated by hand.
+    zh: >-
+      假设第 2 节所列的谱高度比较和局部估计成立，我们证明，对任意整数进制 <span class="formula"><i>a</i> ≥ 2</span>，长度至少为 8 的全 1 数都有一个重数为 1 的奇素因子。
+      记 <span class="formula"><i>P</i>(<i>m</i>) = ∏<sub><i>p</i>∥<i>m</i></sub> <i>p</i></span>。当 <span class="formula"><i>n</i> ≥ 9</span> 时，我们得到 <span class="formula"><i>P</i>(<i>a</i><sup><i>n</i></sup> ± 1) &gt; <i>a</i> + 1</span>。
+      对于长度为 6 或 7 的全 1 数，若 <i>a</i> 或 <span class="formula"><i>a</i> − 1</span> 是强数，我们证明它有重数为 1 的素因子。
+      对于长度为 8 的情形，我们证明，只要整数 <span class="formula"><i>a</i> &gt; <i>b</i> &gt; 0</span> 互素，<span class="formula">(<i>a</i><sup>8</sup> − <i>b</i><sup>8</sup>)/(<i>a</i> − <i>b</i>)</span> 中所有重数为 1 的奇素因子的乘积就同时大于 1 和 <span class="formula">exp(−1.976)<i>a</i><sup>0.339</sup></span>。
+      证明的关键是用两种方式将这个八次型改写为两个四次幂之差。其中一种改写使高度不等式中的标记点全实，并将普通情形归结为 8 个可手算处理的小进制。
 
 - month: "2026-12"
   title: "Limit Profiles for Inverse Totient Counts in Sparse Arithmetic Progressions"
   pdf: /files/ai-gacha/critical-profiles-astra.pdf
+  abstract:
+    en: >-
+      Let <span class="formula"><i>T</i>(<i>tY</i>; <i>h</i>, <i>b</i>)</span> count the positive integers
+      <span class="formula"><i>n</i> ≡ <i>b</i> (mod <i>h</i>)</span> with <span class="formula">φ(<i>n</i>) ≤ <i>tY</i></span>.
+      For any prescribed moduli with <span class="formula"><i>Y</i>/<i>h</i> → ∞</span>, we characterize all pointwise limits of
+      <span class="formula"><i>T</i>(<i>tY</i>; <i>h</i>, <i>b</i>)</span> divided by the usual main term at <span class="formula"><i>t</i> = 1</span>,
+      as the reduced class varies. The limit <i>P</i> must satisfy <span class="formula"><i>P</i>(<i>t</i>) ≥ <i>t</i></span>
+      and an explicit bound on <span class="formula">∫<sub>0</sub><sup>∞</sup> (<i>P</i>(<i>t</i>) − <i>t</i>) d<i>t</i>/<i>t</i></span>.
+      We realize every admissible limit, including its values at jumps.
+      For prime moduli near the critical scale <span class="formula"><i>Y</i>/log log log <i>Y</i></span>, the same limits occur with
+      <span class="formula"><i>b</i> = 1</span> if the modulus can vary in a short interval.
+      We prove stability at the upper endpoint and give a second-order estimate for the maximum in sparser progressions.
+      The method extends to multiplicative functions with deviations in both directions and, assuming the rational <i>abc</i> inequality, to ranks in Lucas sequences.
+    zh: >-
+      记 <span class="formula"><i>T</i>(<i>tY</i>; <i>h</i>, <i>b</i>)</span> 为满足 <span class="formula"><i>n</i> ≡ <i>b</i> (mod <i>h</i>)</span> 且 <span class="formula">φ(<i>n</i>) ≤ <i>tY</i></span> 的正整数 <i>n</i> 的个数。
+      对任意给定的、满足 <span class="formula"><i>Y</i>/<i>h</i> → ∞</span> 的模数序列，我们用 <span class="formula"><i>t</i> = 1</span> 时的通常主项对该计数归一化，并刻画既约剩余类变化时所有可能的逐点极限。
+      极限函数 <i>P</i> 必须满足 <span class="formula"><i>P</i>(<i>t</i>) ≥ <i>t</i></span>，且积分 <span class="formula">∫<sub>0</sub><sup>∞</sup> (<i>P</i>(<i>t</i>) − <i>t</i>) d<i>t</i>/<i>t</i></span> 满足一个显式上界。
+      我们构造出每个符合条件的极限，包括它在跳跃点处的取值。对于临界尺度 <span class="formula"><i>Y</i>/log log log <i>Y</i></span> 附近的素数模，只要允许模数在一个短区间内变化，固定 <span class="formula"><i>b</i> = 1</span> 也能得到相同的极限。
+      我们证明了上端点处的稳定性，并给出更稀疏的等差数列中最大值的二阶估计。这一方法还适用于有双向偏差的积性函数。在假设有理数上的 <i>abc</i> 不等式成立时，它也适用于 Lucas 序列中素数的出现秩。
 
 - month: "2026-12"
   title: "Deterministic Equal-Area Packings of Reciprocal Rectangles"
   pdf: /files/ai-gacha/reciprocal-packing.pdf
+  abstract:
+    en: >-
+      For every integer <span class="formula"><i>m</i> ≥ 10<sup>100</sup></span>, the rectangles of dimensions
+      <span class="formula">1/<i>n</i></span> by <span class="formula">1/(<i>n</i> + 1)</span>, <span class="formula"><i>n</i> ≥ <i>m</i></span>,
+      pack into every rectangle of area <span class="formula">1/<i>m</i></span> and aspect ratio at most <span class="formula">10<sup>−15</sup><i>m</i></span>.
+      The linear dependence on <i>m</i> is optimal up to a constant. The same aspect ratio bound holds for squares of side
+      <span class="formula">1/<i>n</i></span> with target area <span class="formula">∑<sub><i>n</i>≥<i>m</i></sub> <i>n</i><sup>−2</sup></span>.
+      Our main theorem allows independent errors of size <span class="formula"><i>n</i><sup>−13/10</sup></span> in both side lengths relative to
+      <span class="formula">1/(<i>n</i> + 1)</span> and a countable family of containers with small total semiperimeter.
+      We give a deterministic construction. We round the combined demand of gaps with similar heights
+      and use the ranks of the remaining indices to choose new row heights.
+      For effectively enumerated algebraic input, each tile can be located in finitely many steps.
+      Both packing results concern sufficiently late tails.
+    zh: >-
+      对任意整数 <span class="formula"><i>m</i> ≥ 10<sup>100</sup></span>，所有边长分别为 <span class="formula">1/<i>n</i></span> 和 <span class="formula">1/(<i>n</i> + 1)</span> 的矩形（<span class="formula"><i>n</i> ≥ <i>m</i></span>），都可以无重叠地放入任意面积为 <span class="formula">1/<i>m</i></span>、长宽比不超过 <span class="formula">10<sup>−15</sup><i>m</i></span> 的矩形中。
+      在常数因子意义下，长宽比上界对 <i>m</i> 的线性依赖是最优的。对于边长为 <span class="formula">1/<i>n</i></span> 的正方形，当目标矩形的面积为 <span class="formula">∑<sub><i>n</i>≥<i>m</i></sub> <i>n</i><sup>−2</sup></span> 时，同样的长宽比上界也成立。
+      主定理允许两条边长分别相对于 <span class="formula">1/(<i>n</i> + 1)</span> 有不超过 <span class="formula"><i>n</i><sup>−13/10</sup></span> 的独立误差，也允许使用半周长总和较小的可数个容器。
+      我们给出了一种确定性构造，将高度相近的空隙所需的矩形数量合并后取整，再根据剩余下标的排序位置确定新行的高度。对于可有效枚举的代数数输入，每一块的位置都能在有限步内确定。两项铺砌结果都只涉及起始下标充分大的序列尾部。

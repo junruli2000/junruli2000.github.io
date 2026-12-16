@@ -66,4 +66,7 @@
   [arXiv](https://arxiv.org/abs/2604.19462)
 
 {% assign gacha_page = site.pages | where: "layout", "ai-gacha" | where: "lang", active_lang | first %}
-<p class="ai-gacha-link"><a href="{{ gacha_page.url | relative_url }}">{{ gacha_page.title }} <span aria-hidden="true">→</span></a></p>
+<p class="ai-gacha-link">
+  <a href="{{ gacha_page.url | relative_url }}">{{ gacha_page.title }} <span aria-hidden="true">→</span></a>
+  <span class="ai-gacha-description">{{ locale.ai_gacha_description | escape }}</span>
+</p>
