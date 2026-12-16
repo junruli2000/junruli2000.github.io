@@ -96,6 +96,8 @@ a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible { outline: 2
 .formula sup { font-size: .7em; }
 
 .ai-gacha { max-width: 920px; margin: clamp(40px, 10vh, 100px) auto; padding: 0 24px; }
+.ai-gacha .workspace-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ai-gacha .language-switch { min-width: 64px; min-height: 40px; font-size: 14px; }
 .ai-gacha .section-body > p { margin-bottom: 32px; font-size: 16px; line-height: 1.8; }
 .ai-gacha ul { border-block: 1px solid var(--rule); }
 .ai-gacha li { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 28px; align-items: baseline; line-height: 1.6; padding: 21px 0; }

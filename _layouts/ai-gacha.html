@@ -8,11 +8,15 @@
     {% include seo.html %}
     <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/workspace.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script defer src="{{ '/assets/js/language-switch.js' | relative_url }}"></script>
   </head>
   <body>
     <main class="ai-gacha">
       <header class="workspace-heading">
         <h1>{{ page.title | escape }}</h1>
+        <a class="language-switch" data-language-switch href="{{ page.translation_url | relative_url }}" hreflang="{{ locale.switch_lang }}" title="{{ locale.switch_description }}">
+          <span lang="{{ locale.switch_lang }}">{{ locale.switch_label }}</span>
+        </a>
       </header>
       <div class="section-body">
         <p>{{ page.excerpt | escape }}</p>
