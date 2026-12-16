@@ -43,22 +43,23 @@
       我们证明了上端点处的稳定性，并给出更稀疏的等差数列中最大值的二阶估计。这一方法还适用于有双向偏差的积性函数。在假设有理数上的 <i>abc</i> 不等式成立时，它也适用于 Lucas 序列中素数的出现秩。
 
 - month: "2026-12"
-  title: "Packing Tails of Reciprocal Rectangles from Index 10⁹"
+  title: "Packing Reciprocal Rectangles and Harmonic Squares from Index 3 × 10⁸"
   pdf: /files/ai-gacha/reciprocal-packing.pdf
   abstract:
     en: >-
-      We prove with computer assistance that for every integer <span class="formula"><i>N</i> ≥ 10<sup>9</sup></span>
-      the rectangles of sides <span class="formula">1/<i>n</i>, 1/(<i>n</i> + 1)</span>, <span class="formula"><i>n</i> ≥ <i>N</i></span>,
-      fit in any rectangle of area <span class="formula">1/<i>N</i></span> and aspect ratio at most two.
-      A block of consecutive indices creates gaps with controlled heights.
-      A deadline rule then assigns later tiles to the gaps.
-      The computer-assisted step is a finite, integer-arithmetic bound for a recurrence on row ends, independent of <i>N</i>.
-      We also prove a limitation of retaining all gaps up to a single transition and a necessary condition on short separations in any solution.
-      The unit square problem starting at <span class="formula"><i>n</i> = 1</span> remains open in this work.
+      For each integer <span class="formula"><i>n</i> ≥ <i>N</i></span>, choose the two side lengths of a rectangle independently in
+      <span class="formula">[1/(<i>n</i> + 1), 1/<i>n</i>]</span>.
+      We give a deterministic, computer-assisted construction that packs all these rectangles into any rectangle of equal total area
+      and aspect ratio at most <span class="formula">100<i>N</i>/(3 × 10<sup>8</sup>)</span> whenever
+      <span class="formula"><i>N</i> ≥ 3 × 10<sup>8</sup></span>.
+      This includes reciprocal rectangles and harmonic squares of side <span class="formula">1/<i>n</i></span>.
+      We also allow a finite or countable family of containers of the same total area with total semiperimeter at most 0.000585.
+      A slicing argument gives a necessary condition for extending a finite packing, even with arbitrary rotations.
+      The unit square problem for reciprocal rectangles starting at <span class="formula"><i>n</i> = 1</span> remains open.
     zh: >-
-      我们借助计算机证明，对任意整数 <span class="formula"><i>N</i> ≥ 10<sup>9</sup></span>，所有边长分别为
-      <span class="formula">1/<i>n</i></span> 和 <span class="formula">1/(<i>n</i> + 1)</span> 的矩形（<span class="formula"><i>n</i> ≥ <i>N</i></span>）都能无重叠地放入任意面积为 <span class="formula">1/<i>N</i></span>、长宽比不超过 2 的矩形中。
-      我们先铺设一批编号连续的矩形，控制所留空隙的高度，再按最早截止时间优先的规则将后续矩形分配给这些空隙。
-      计算机辅助的部分只需通过有限次整数运算，为行尾空隙的递推式给出上界，计算与 <i>N</i> 无关。
-      我们还证明了将所有空隙保留到同一阶段再处理这一策略的局限，并给出任何解中短间隙分布必须满足的条件。
-      本文尚未解决从 <span class="formula"><i>n</i> = 1</span> 开始铺满单位正方形的问题。
+      对每个整数 <span class="formula"><i>n</i> ≥ <i>N</i></span>，从区间 <span class="formula">[1/(<i>n</i> + 1), 1/<i>n</i>]</span> 中独立选取矩形的两条边长。
+      我们借助计算机给出一个确定性构造，证明当 <span class="formula"><i>N</i> ≥ 3 × 10<sup>8</sup></span> 时，这些矩形可以无重叠地放入总面积相等、长宽比不超过 <span class="formula">100<i>N</i>/(3 × 10<sup>8</sup>)</span> 的任意矩形中。
+      这一结论同时涵盖倒数矩形和边长为 <span class="formula">1/<i>n</i></span> 的调和正方形。
+      容器也可以是有限个或可数无穷个矩形，只要总面积相等且半周长之和不超过 0.000585。
+      我们还用切片法给出了延拓有限铺排的必要条件，即使允许任意旋转也成立。
+      从 <span class="formula"><i>n</i> = 1</span> 开始用倒数矩形铺满单位正方形的问题仍未解决。
