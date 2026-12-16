@@ -1,0 +1,23 @@
+_data/ai_gacha.yml
+  s_ff5109c7c44c64::t_93181e6e7bf1f7 2-4
+  s_ff5109c7c44c64::t_4b4e69dc71ce82 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d83d38520a7b5bd2b6cdb674cca44667e7c0ce56",
+  "prompts": {},
+  "sessions": {
+    "s_ff5109c7c44c64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f2b-5fbd-7ba3-b56f-b3a829888c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李君儒 <lijunru@U-744RWV07-0201.local>"
+    }
+  },
+  "trace_turns": {
+    "t_93181e6e7bf1f7": 35
+  }
+}
