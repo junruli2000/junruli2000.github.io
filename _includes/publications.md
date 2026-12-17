@@ -65,8 +65,7 @@
   Lesi Chen, Xinliang Zhang, Chengchang Liu, **Junru Li**, Luo Luo, Jingzhao Zhang {{ locale.contribution_order }}     
   [arXiv](https://arxiv.org/abs/2604.19462)
 
-{% assign gacha_page = site.pages | where: "layout", "ai-gacha" | where: "lang", active_lang | first %}
-<p class="ai-gacha-link">
-  <a href="{{ gacha_page.url | relative_url }}">{{ gacha_page.title }} <span aria-hidden="true">→</span></a>
-  <span class="ai-gacha-description">{{ locale.ai_gacha_description | escape }}</span>
-</p>
+<section class="ai-gacha-note" aria-labelledby="ai-gacha-title">
+  <h3 id="ai-gacha-title">{{ locale.ai_gacha_title | escape }}</h3>
+  <p>{{ locale.ai_gacha_description | escape }}</p>
+</section>

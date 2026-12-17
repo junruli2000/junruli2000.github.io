@@ -22,9 +22,11 @@ en:
   publication_order: "Authors are Listed in **Alphabetical Order** (unless stated otherwise)."
   contribution_order: "(contribution order)"
   manuscripts: "Manuscript"
-  ai_gacha_description: "Here are some interesting results from my experiments with AI autoresearch."
-  show_abstract: "Show abstract"
-  hide_abstract: "Hide abstract"
+  ai_gacha_title: "AI Gacha Results"
+  ai_gacha_description: >-
+    Here are some interesting results from my experiments with AI autoresearch.
+    These papers were generated almost entirely by AI from very simple prompts I wrote.
+    I won’t submit any of these papers to a journal or conference until they have been understood, verified, and rewritten by humans.
   blog_empty: "No blog posts yet."
   blog_directory_label: "Directory"
   blog_directory_empty: "No categories yet."
@@ -67,9 +69,8 @@ zh:
   publication_order: "除特别说明外，作者均按**姓氏字母顺序**排列。"
   contribution_order: "（按贡献排序）"
   manuscripts: "未发表论文"
-  ai_gacha_description: "这里收录了我用 AI autoresearch 得到的一些有趣结果。"
-  show_abstract: "展开摘要"
-  hide_abstract: "收起摘要"
+  ai_gacha_title: "AI“抽卡”结果"
+  ai_gacha_description: "这里收录了我用 AI autoresearch 得到的一些有趣结果。我只写了很简单的提示词，这些论文几乎完全由 AI 生成。在人类研究者理解、验证并改写这些论文之前，我不会将其中任何一篇投给期刊或会议。"
   blog_empty: "暂无博客文章。"
   blog_directory_label: "目录"
   blog_directory_empty: "暂无目录。"
