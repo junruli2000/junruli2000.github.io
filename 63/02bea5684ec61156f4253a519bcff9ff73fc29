@@ -1,0 +1,32 @@
+_data/locales.yml
+  s_e5ad899c99198f::t_5aa888422ff2e7 27,74
+  s_e5ad899c99198f::t_ec27d10079b8c8 28
+assets/css/workspace.css
+  s_e5ad899c99198f::t_09dedee4a3c4a5 90-91
+_includes/publications.md
+  s_e5ad899c99198f::t_d19728b6d3e037 72
+  s_e5ad899c99198f::t_bebf4ad4c1333f 68,71,73-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6302bea5684ec61156f4253a519bcff9ff73fc29",
+  "prompts": {},
+  "sessions": {
+    "s_e5ad899c99198f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849e-faef-70f2-bb12-1d408934319d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李君儒 <lijunru@U-744RWV07-0201.local>"
+    }
+  },
+  "trace_turns": {
+    "t_09dedee4a3c4a5": 12,
+    "t_5aa888422ff2e7": 7,
+    "t_bebf4ad4c1333f": 8,
+    "t_d19728b6d3e037": 12,
+    "t_ec27d10079b8c8": 12
+  }
+}
