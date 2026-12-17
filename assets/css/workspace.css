@@ -87,6 +87,8 @@ a:focus-visible, button:focus-visible, [tabindex="0"]:focus-visible { outline: 2
 .section-publications .paper-year-heading > strong { color: var(--accent); font: 16px var(--mono); }
 .section-publications .section-body li { padding: 21px 0; font-size: 16px; line-height: 1.85; }
 .paper-title { display: block; margin-bottom: 9px; color: var(--ink); font: 500 20px/1.55 var(--sans); }
+.paper-title .keep-together { white-space: nowrap; }
+.paper-title math { font: 400 1.08em "STIX Two Math", "Cambria Math", math; }
 .paper-title + br { display: none; }
 .section-publications .section-body li a { display: inline-block; margin-top: 10px; padding: 4px 10px; background: #1b3147; border: 1px solid #365871; border-radius: 4px; color: #afd8df; font: 14px/1.6 var(--mono); text-decoration: none; }
 .section-publications .section-body li a:hover { border-color: var(--accent); background: #26445b; }

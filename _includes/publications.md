@@ -65,7 +65,12 @@
   Lesi Chen, Xinliang Zhang, Chengchang Liu, **Junru Li**, Luo Luo, Jingzhao Zhang {{ locale.contribution_order }}     
   [arXiv](https://arxiv.org/abs/2604.19462)
 
-<section class="ai-gacha-note" aria-labelledby="ai-gacha-title">
+<section class="ai-gacha-note" aria-labelledby="ai-gacha-title" markdown="1">
   <h3 id="ai-gacha-title">{{ locale.ai_gacha_title | escape }}</h3>
   <p>{{ locale.ai_gacha_description | escape }}</p>
+
+- *Packing Reciprocal Rectangles and Harmonic Squares from <span class="keep-together">Index <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">3\cdot 10^8</annotation></semantics></math></span>*<br>
+  **Junru Li**<br>
+  [Hexagon](https://hexagonmath.org/2612.03287v1)
+
 </section>
