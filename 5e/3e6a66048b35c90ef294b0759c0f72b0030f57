@@ -1,0 +1,22 @@
+_includes/publications.md
+  s_e5ad899c99198f::t_5417847804c140 72,74,78,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5e3e6a66048b35c90ef294b0759c0f72b0030f57",
+  "prompts": {},
+  "sessions": {
+    "s_e5ad899c99198f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2849e-faef-70f2-bb12-1d408934319d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "李君儒 <lijunru@U-744RWV07-0201.local>"
+    }
+  },
+  "trace_turns": {
+    "t_5417847804c140": 22
+  }
+}
