@@ -70,10 +70,10 @@
   <p>{{ locale.ai_gacha_description | escape }}</p>
 
 - *Information-Theoretic Distributed Point Functions over Finite Abelian Groups and Fast Unit Answers for Private Information Retrieval*<br>
-  **Junru Li**<br>
+  **Junru Li** <small class="ai-gacha-usage" title="{{ locale.ai_gacha_usage_hint | escape }}">{{ locale.ai_gacha_usage | replace: '%s', '1.3%' | escape }}</small><br>
   [Hexagon](https://hexagonmath.org/2612.03534v1)
 - *Simple Prime Factors of Repunits*<br>
-  **Junru Li**<br>
+  **Junru Li** <small class="ai-gacha-usage" title="{{ locale.ai_gacha_usage_hint | escape }}">{{ locale.ai_gacha_usage | replace: '%s', '2.4%' | escape }}</small><br>
   [Hexagon](https://hexagonmath.org/2612.03509v1)
 
 </section>

@@ -28,6 +28,8 @@ en:
     (I understand the main conclusions, but I may not follow the intermediate steps).
     These papers were generated almost entirely by AI from very simple prompts I wrote.
     I won’t submit any of these papers to a journal or conference until they have been understood, verified, and rewritten by humans.
+  ai_gacha_usage: "(+ GPT-6.3 Astra, ~%s of the ChatGPT\u00A0Pro\u00A0200 weekly limit)"
+  ai_gacha_usage_hint: "Estimated usage for research and writing, excluding separate verification runs."
   blog_empty: "No blog posts yet."
   blog_directory_label: "Directory"
   blog_directory_empty: "No categories yet."
@@ -72,6 +74,8 @@ zh:
   manuscripts: "未发表论文"
   ai_gacha_title: "AI“抽卡”结果"
   ai_gacha_description: "这里收录了我用 AI autoresearch 得到的一些有趣结果（我理解这些主要结论，但不一定理解中间步骤）。我只写了很简单的提示词，这些论文几乎完全由 AI 生成。在人类研究者理解、验证并改写这些论文之前，我不会将其中任何一篇投给期刊或会议。"
+  ai_gacha_usage: "（+ 约 %s ChatGPT\u00A0Pro\u00A0200 周额度的 GPT-6.3 Astra）"
+  ai_gacha_usage_hint: "估算包括研究和正文写作，不含独立验证。"
   blog_empty: "暂无博客文章。"
   blog_directory_label: "目录"
   blog_directory_empty: "暂无目录。"
