@@ -69,6 +69,9 @@
   <h3 id="ai-gacha-title">{{ locale.ai_gacha_title | escape }}</h3>
   <p>{{ locale.ai_gacha_description | escape }}</p>
 
+- *Directed Girth Within One of the Caccetta–Häggkvist Bound*<br>
+  **Junru Li** <small class="ai-gacha-usage" title="{{ locale.ai_gacha_usage_hint | escape }}">{{ locale.ai_gacha_usage | replace: '%s', '14.3%' | escape }}</small><br>
+  [Hexagon](https://hexagonmath.org/2612.09243v1)
 - *Lower Bounds for Distributed Point Functions and Locally Decodable Codes with Joint Privacy*<br>
   **Junru Li** <small class="ai-gacha-usage" title="{{ locale.ai_gacha_usage_hint | escape }}">{{ locale.ai_gacha_usage | replace: '%s', '1.2%' | escape }}</small><br>
   [Hexagon](https://hexagonmath.org/2612.06397v1)
